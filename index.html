@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今宏科技 - AI 智能助手</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            /* 提取自 Logo 的品牌色：深蓝色 */
+            --brand-blue: #1A3673; 
+        }
+        body {
+            background-color: #F3F4F6;
+            margin: 0;
+            overflow: hidden;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        .nav-blue {
+            background-color: var(--brand-blue);
+        }
+        .iframe-wrapper {
+            /* 自动计算高度：屏幕高度减去导航栏高度 */
+            height: calc(100vh - 72px); 
+            background: white;
+            border-radius: 16px 16px 0 0; /* 顶部圆角，更具现代感 */
+            box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="flex flex-col h-screen">
+
+    <header class="h-[72px] nav-blue flex items-center justify-between px-6 md:px-10 z-10 shadow-lg">
+        <div class="flex items-center gap-4">
+            <div class="bg-white p-1.5 rounded-md">
+                <div class="text-[var(--brand-blue)] font-black text-xl tracking-tight">GOHOPE</div>
+            </div>
+            <div class="h-6 w-[1px] bg-white/30 mx-1"></div>
+            <h1 class="text-white text-lg font-medium tracking-wide">今宏科技 AI 智能助手</h1>
+        </div>
+        
+        <div class="flex items-center gap-6">
+            <div class="hidden md:flex items-center gap-2">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                </span>
+                <span class="text-white/80 text-sm italic">Let's go easy!</span>
+            </div>
+            <button onclick="location.reload()" class="bg-white/10 hover:bg-white/20 text-white text-sm py-1.5 px-4 rounded-full border border-white/20 transition-all">
+                刷新对话
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 px-4 pt-4 md:px-8 md:pt-6 bg-gray-100">
+        <div class="max-w-7xl mx-auto h-full flex flex-col">
+            
+            <div class="iframe-wrapper">
+                <iframe
+                    src="http://192.168.10.181/chatbot/miAZ9gjQvLRVv58M"
+                    style="width: 100%; height: 100%;"
+                    frameborder="0"
+                    allow="microphone; camera; clipboard-read; clipboard-write">
+                </iframe>
+            </div>
+            
+            <footer class="py-2 flex justify-between items-center text-[10px] text-gray-400 uppercase tracking-widest px-2">
+                <div>© 2025 今宏科技 GOHOPE TECHNOLOGY</div>
+                <div>智能体工作站 v1.0</div>
+            </footer>
+        </div>
+    </main>
+
+</body>
+</html>
